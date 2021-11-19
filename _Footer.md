@@ -1,0 +1,2 @@
+Radio Lumisial nació en 2008 como un medio de Difusión sobre el trabajo interior de todo iniciado en los Sagrados misterios iniciáticos. De la mano de investigador M.Diaz, profesor de Yoga, diplomado en naturopatia,deportista autodidacta, e iniciado en los estudios Gnósticos de V.M Aún Weor.
+Tras 13 años de silencio, el profesor Díaz regresa de nuevo con divulgación dedicada al estudio d las profecías de diferentes culturas y latitudes, para señalar con exactitud meridiana los tiempo de los cuales quedan registros en todos los mapas profeticos. 
